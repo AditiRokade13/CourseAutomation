@@ -16,7 +16,7 @@ public class CourseTest extends BaseTest {
     HomePage home;
     CoursePage course;
 
-    @BeforeClass
+    @BeforeClass()
     public void initTest() {
         logger.info("Initializing CourseTest");
 

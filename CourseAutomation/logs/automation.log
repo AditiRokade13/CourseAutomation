@@ -1,55 +1,84 @@
-2026-07-10 12:54:33 [main] INFO  testcases.CourseTest - Initializing CourseTest
-2026-07-10 12:54:41 [main] INFO  testcases.CourseTest - Driver setup complete
-2026-07-10 12:54:41 [main] INFO  testcases.CourseTest - Page objects initialized
-2026-07-10 12:54:41 [main] INFO  testcases.CourseTest - Starting searchCourseTest
-2026-07-10 12:54:41 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
-2026-07-10 12:54:46 [main] INFO  testcases.CourseTest - Search submitted successfully
-2026-07-10 12:54:46 [main] INFO  testcases.CourseTest - Starting applyFiltersTest
-2026-07-10 12:54:46 [main] INFO  testcases.CourseTest - Applying Beginner and English filters
-2026-07-10 12:54:49 [main] INFO  testcases.CourseTest - Filters applied successfully
-2026-07-10 12:54:49 [main] INFO  testcases.CourseTest - Starting displayFirstTwoCoursesTest
-2026-07-10 12:54:49 [main] INFO  testcases.CourseTest - Extracting and displaying first two courses
-2026-07-10 12:54:50 [main] INFO  testcases.CourseTest - Course extraction finished
-2026-07-10 12:54:53 [main] INFO  testcases.LanguageTest - Initializing LanguageTest
-2026-07-10 12:54:57 [main] INFO  testcases.LanguageTest - Driver setup completed
-2026-07-10 12:54:57 [main] INFO  testcases.LanguageTest - LanguagePage object created
-2026-07-10 12:54:57 [main] INFO  testcases.LanguageTest - Starting extractLanguagesAndLevelsTest
-2026-07-10 12:55:05 [main] INFO  testcases.LanguageTest - Languages and levels extracted successfully
-2026-07-10 12:55:05 [main] INFO  testcases.LanguageTest - Closing browser after LanguageTest
-2026-07-10 12:55:08 [main] INFO  testcases.LanguageTest - Browser closed successfully
-2026-07-10 12:55:08 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
-2026-07-10 12:55:13 [main] INFO  testcases.EnterpriseTest - Driver setup completed
-2026-07-10 12:55:13 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
-2026-07-10 12:55:13 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
-2026-07-10 12:55:24 [main] INFO  testcases.EnterpriseTest - Navigation to Enterprise page completed
-2026-07-10 12:55:24 [main] INFO  testcases.EnterpriseTest - Starting fillEnterpriseFormTest
-2026-07-10 12:55:25 [main] INFO  testcases.EnterpriseTest - Enterprise form filled successfully
-2026-07-10 12:55:25 [main] INFO  testcases.EnterpriseTest - Starting submitEnterpriseFormTest
-2026-07-10 12:55:25 [main] INFO  testcases.EnterpriseTest - Enterprise form submitted successfully
-2026-07-10 12:55:26 [main] INFO  testcases.EnterpriseTest - Screenshot captured successfully for error message
-2026-07-10 12:55:26 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
-2026-07-10 12:55:30 [main] INFO  testcases.EnterpriseTest - Browser closed successfully
-2026-07-10 16:45:03 [main] INFO  testcases.CourseTest - Initializing CourseTest
-2026-07-10 16:45:17 [main] INFO  testcases.CourseTest - Driver setup complete
-2026-07-10 16:45:17 [main] INFO  testcases.CourseTest - Page objects initialized
-2026-07-10 16:45:18 [main] INFO  testcases.CourseTest - Starting searchCourseTest
-2026-07-10 16:45:18 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
-2026-07-10 16:45:18 [main] INFO  testcases.LanguageTest - Initializing LanguageTest
-2026-07-10 16:45:25 [main] INFO  testcases.LanguageTest - Driver setup completed
-2026-07-10 16:45:25 [main] INFO  testcases.LanguageTest - LanguagePage object created
-2026-07-10 16:45:25 [main] INFO  testcases.LanguageTest - Starting extractLanguagesAndLevelsTest
-2026-07-10 16:46:04 [main] INFO  testcases.LanguageTest - Languages and levels extracted successfully
-2026-07-10 16:46:04 [main] INFO  testcases.LanguageTest - Closing browser after LanguageTest
-2026-07-10 16:46:07 [main] INFO  testcases.LanguageTest - Browser closed successfully
-2026-07-10 16:46:07 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
-2026-07-10 16:46:17 [main] INFO  testcases.EnterpriseTest - Driver setup completed
-2026-07-10 16:46:17 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
-2026-07-10 16:46:17 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
-2026-07-10 16:46:54 [main] INFO  testcases.EnterpriseTest - Navigation to Enterprise page completed
-2026-07-10 16:46:54 [main] INFO  testcases.EnterpriseTest - Starting fillEnterpriseFormTest
-2026-07-10 16:46:55 [main] INFO  testcases.EnterpriseTest - Enterprise form filled successfully
-2026-07-10 16:46:55 [main] INFO  testcases.EnterpriseTest - Starting submitEnterpriseFormTest
-2026-07-10 16:46:55 [main] INFO  testcases.EnterpriseTest - Enterprise form submitted successfully
-2026-07-10 16:46:55 [main] INFO  testcases.EnterpriseTest - Screenshot captured successfully for error message
-2026-07-10 16:46:55 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
-2026-07-10 16:47:00 [main] INFO  testcases.EnterpriseTest - Browser closed successfully
+2026-07-10 18:08:21 [main] INFO  testcases.LanguageTest - Initializing LanguageTest
+2026-07-10 18:08:25 [main] INFO  testcases.LanguageTest - Driver setup completed
+2026-07-10 18:08:25 [main] INFO  testcases.LanguageTest - LanguagePage object created
+2026-07-10 18:08:25 [main] INFO  testcases.LanguageTest - Starting extractLanguagesAndLevelsTest
+2026-07-10 18:08:45 [main] INFO  testcases.LanguageTest - Closing browser after LanguageTest
+2026-07-10 18:08:47 [main] INFO  testcases.LanguageTest - Browser closed successfully
+2026-07-10 18:08:47 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
+2026-07-10 18:08:54 [main] INFO  testcases.EnterpriseTest - Driver setup completed
+2026-07-10 18:08:54 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
+2026-07-10 18:08:54 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
+2026-07-10 18:08:56 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
+2026-07-10 18:08:59 [main] INFO  testcases.EnterpriseTest - Browser closed successfully
+2026-07-10 18:10:31 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
+2026-07-10 18:10:37 [main] INFO  testcases.EnterpriseTest - Driver setup completed
+2026-07-10 18:10:37 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
+2026-07-10 18:10:37 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
+2026-07-10 18:10:45 [main] INFO  testcases.EnterpriseTest - Navigation to Enterprise page completed
+2026-07-10 18:10:45 [main] INFO  testcases.EnterpriseTest - Starting fillEnterpriseFormTest
+2026-07-10 18:10:46 [main] INFO  testcases.EnterpriseTest - Enterprise form filled successfully
+2026-07-10 18:10:46 [main] INFO  testcases.EnterpriseTest - Starting submitEnterpriseFormTest
+2026-07-10 18:10:46 [main] INFO  testcases.EnterpriseTest - Enterprise form submitted successfully
+2026-07-10 18:10:46 [main] INFO  testcases.EnterpriseTest - Screenshot captured successfully for error message
+2026-07-10 18:10:46 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
+2026-07-10 18:10:51 [main] INFO  testcases.EnterpriseTest - Browser closed successfully
+2026-07-10 18:13:23 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
+2026-07-10 18:13:28 [main] INFO  testcases.EnterpriseTest - Driver setup completed
+2026-07-10 18:13:28 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
+2026-07-10 18:13:28 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
+2026-07-10 18:13:35 [main] INFO  testcases.EnterpriseTest - Navigation to Enterprise page completed
+2026-07-10 18:13:35 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
+2026-07-10 18:13:38 [main] INFO  testcases.EnterpriseTest - Browser closed successfully
+2026-07-10 18:15:11 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
+2026-07-10 18:15:22 [main] INFO  testcases.EnterpriseTest - Driver setup completed
+2026-07-10 18:15:22 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
+2026-07-10 18:15:22 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
+2026-07-10 18:15:29 [main] INFO  testcases.EnterpriseTest - Navigation to Enterprise page completed
+2026-07-10 18:15:29 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
+2026-07-10 18:15:33 [main] INFO  testcases.EnterpriseTest - Browser closed successfully
+2026-07-13 12:27:17 [main] INFO  testcases.CourseTest - Initializing CourseTest
+2026-07-13 12:27:32 [main] INFO  testcases.CourseTest - Driver setup complete
+2026-07-13 12:27:32 [main] INFO  testcases.CourseTest - Page objects initialized
+2026-07-13 12:27:32 [main] INFO  testcases.CourseTest - Starting searchCourseTest
+2026-07-13 12:27:32 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
+2026-07-13 12:27:35 [main] INFO  testcases.CourseTest - Search submitted successfully
+2026-07-13 12:33:02 [main] INFO  testcases.CourseTest - Starting searchCourseTest
+2026-07-13 12:33:02 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
+2026-07-13 12:33:34 [main] INFO  testcases.CourseTest - Starting searchCourseTest
+2026-07-13 12:33:34 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
+2026-07-13 12:35:14 [main] INFO  testcases.CourseTest - Starting searchCourseTest
+2026-07-13 12:35:14 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
+2026-07-13 12:36:23 [main] INFO  testcases.CourseTest - Initializing CourseTest
+2026-07-13 12:36:35 [main] INFO  testcases.CourseTest - Driver setup complete
+2026-07-13 12:36:35 [main] INFO  testcases.CourseTest - Page objects initialized
+2026-07-13 12:36:35 [main] INFO  testcases.CourseTest - Starting searchCourseTest
+2026-07-13 12:36:35 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
+2026-07-13 12:36:44 [main] INFO  testcases.CourseTest - Search submitted successfully
+2026-07-13 12:36:44 [main] INFO  testcases.CourseTest - Starting applyFiltersTest
+2026-07-13 12:36:44 [main] INFO  testcases.CourseTest - Applying Beginner and English filters
+2026-07-13 12:36:47 [main] INFO  testcases.CourseTest - Filters applied successfully
+2026-07-14 11:34:04 [main] INFO  testcases.CourseTest - Initializing CourseTest
+2026-07-14 11:34:15 [main] INFO  testcases.CourseTest - Driver setup complete
+2026-07-14 11:34:15 [main] INFO  testcases.CourseTest - Page objects initialized
+2026-07-14 11:34:15 [main] INFO  testcases.CourseTest - Starting searchCourseTest
+2026-07-14 11:34:15 [main] INFO  testcases.CourseTest - Searching for 'Web Development'
+2026-07-14 11:34:31 [main] INFO  testcases.CourseTest - Search submitted successfully
+2026-07-14 11:34:31 [main] INFO  testcases.CourseTest - Starting applyFiltersTest
+2026-07-14 11:34:31 [main] INFO  testcases.CourseTest - Applying Beginner and English filters
+2026-07-14 11:34:35 [main] INFO  testcases.CourseTest - Filters applied successfully
+2026-07-14 11:34:35 [main] INFO  testcases.CourseTest - Starting displayFirstTwoCoursesTest
+2026-07-14 11:34:35 [main] INFO  testcases.CourseTest - Extracting and displaying first two courses
+2026-07-14 11:34:36 [main] INFO  testcases.CourseTest - Course extraction finished
+2026-07-14 11:34:39 [main] INFO  testcases.LanguageTest - Initializing LanguageTest
+2026-07-14 11:34:46 [main] INFO  testcases.LanguageTest - Driver setup completed
+2026-07-14 11:34:46 [main] INFO  testcases.LanguageTest - LanguagePage object created
+2026-07-14 11:34:46 [main] INFO  testcases.LanguageTest - Starting extractLanguagesAndLevelsTest
+2026-07-14 11:34:54 [main] INFO  testcases.LanguageTest - Languages and levels extracted successfully
+2026-07-14 11:34:54 [main] INFO  testcases.LanguageTest - Closing browser after LanguageTest
+2026-07-14 11:34:58 [main] INFO  testcases.LanguageTest - Browser closed successfully
+2026-07-14 11:34:58 [main] INFO  testcases.EnterpriseTest - Initializing EnterpriseTest
+2026-07-14 11:35:03 [main] INFO  testcases.EnterpriseTest - Driver setup completed
+2026-07-14 11:35:03 [main] INFO  testcases.EnterpriseTest - EnterprisePage object created
+2026-07-14 11:35:03 [main] INFO  testcases.EnterpriseTest - Starting navigateToEnterprisePageTest
+2026-07-14 11:35:05 [main] INFO  testcases.EnterpriseTest - Closing browser after EnterpriseTest
+2026-07-14 11:35:08 [main] INFO  testcases.EnterpriseTest - Browser closed successfully

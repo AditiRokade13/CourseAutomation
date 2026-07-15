@@ -1,7 +1,7 @@
 <suite name="TestSuite">
     <test name="AutomationTest">
         <classes>
-            <class name="testcases.CourseTest"/>
+          <class name="testcases.CourseTest"/>
 			<class name="testcases.LanguageTest"/>
 			<class name="testcases.EnterpriseTest"/>
         </classes>

@@ -3,14 +3,16 @@
 <suite name="Failed suite [TestSuite]">
   <test thread-count="5" name="AutomationTest(failed)">
     <classes>
-      <class name="testcases.CourseTest">
+      <class name="testcases.EnterpriseTest">
         <methods>
-          <include name="displayFirstTwoCoursesTest"/>
-          <include name="applyFiltersTest"/>
+          <include name="captureErrorScreenshotTest"/>
+          <include name="navigateToEnterprisePageTest"/>
+          <include name="closeBrowser"/>
+          <include name="submitEnterpriseFormTest"/>
+          <include name="fillEnterpriseFormTest"/>
           <include name="initTest"/>
-          <include name="searchCourseTest"/>
         </methods>
-      </class> <!-- testcases.CourseTest -->
+      </class> <!-- testcases.EnterpriseTest -->
     </classes>
   </test> <!-- AutomationTest(failed) -->
 </suite> <!-- Failed suite [TestSuite] -->
